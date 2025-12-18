@@ -4,3 +4,5 @@
 1. Explore container candidates for lightweight oauth server
 1. Upgrade container images in DTaaS docker installation
 1. Make DTaaS multi-architecture / platform
+1. Migrate to portainer and free container engines
+1. Port DTaaS to Kubernetes
