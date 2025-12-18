@@ -6,3 +6,4 @@
 1. Make DTaaS multi-architecture / platform
 1. Migrate to portainer and free container engines
 1. Port DTaaS to Kubernetes
+1. Make a python app for auto sync the workspace to git
