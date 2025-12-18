@@ -1,4 +1,6 @@
 1. Publish docker image from Github Actions
 1. Multi-architecture / platform docker image
 1. Lightweight image (based on kasm core images)
-1. 
+1. Explore container candidates for lightweight oauth server
+1. Upgrade container images in DTaaS docker installation
+1. Make DTaaS multi-architecture / platform
