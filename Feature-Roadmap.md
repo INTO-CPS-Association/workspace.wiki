@@ -3,7 +3,7 @@
 1. Make a python app for auto sync the workspace to git
 1. Debug statements for kasm vnc server / client to track the data exchange signals / VNC frame refresh rate
 1. Workspace applications
-   1. File server (or increase file upload size in Jupyter Notebook) - [filestash](https://www.filestash.app/)
+   1. File server (or increase file upload size in Jupyter Notebook) - [filestash](https://www.filestash.app/), [filebrowser](https://filebrowser.org/)
    1. VSCode extensions (VSIX): CoPilot
    1. gitlab-runner
 1. Port all compose files to Kubernetes
